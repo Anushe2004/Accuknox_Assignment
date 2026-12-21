@@ -31,4 +31,4 @@ This folder contains my solutions for the three practical tasks in Assignment 1.
 
 ## Written assignment responses
 
-The written responses starting from Question 4 of Assignment 1 through Assignment 3 are provided separately in the PDF included in this repository.
+The written responses starting from Question 4 of Assignment 1 through Assignment 3 are provided separately in the PDF included in a separate folder called "From Assignment 1-d" in this repository.
