@@ -1,3 +1,5 @@
 requests
 sqlite3
 Flask
+statistics
+matplotlib.pyplot
